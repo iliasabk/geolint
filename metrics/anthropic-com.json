@@ -5,12 +5,12 @@
   },
   "url": "https://www.anthropic.com/",
   "finalUrl": "https://www.anthropic.com/",
-  "scannedAt": "2026-12-03T04:59:36.611Z",
-  "durationMs": 1441,
+  "scannedAt": "2026-12-04T05:56:03.977Z",
+  "durationMs": 1650,
   "page": {
     "status": 200,
     "contentType": "text/html; charset=utf-8",
-    "timingMs": 113,
+    "timingMs": 89,
     "redirected": false
   },
   "robots": {
@@ -48,20 +48,6 @@
       "detail": "Checked /agents.json, /ai.txt, /.well-known/ai-plugin.json — all absent. These conventions are early and entirely optional.",
       "fix": "Prioritize /llms.txt; add agents.json or ai.txt only if they fit your AI distribution strategy.",
       "ruleId": "llms-txt/ai-manifest"
-    },
-    {
-      "severity": "warn",
-      "message": "No JSON-LD structured data on the page",
-      "detail": "AI engines use schema.org markup to identify entities, dates, authors and page types. Without it they fall back to unreliable inference.",
-      "fix": "Add JSON-LD blocks describing the page (Article, Organization, BreadcrumbList, FAQPage as appropriate).",
-      "ruleId": "schema/no-jsonld"
-    },
-    {
-      "severity": "info",
-      "message": "No Organization schema found",
-      "detail": "Without entity grounding, engines cannot connect this site to a known organization — weaker trust signals for citation.",
-      "fix": "Add an Organization JSON-LD block (name, url, logo, sameAs links) at least on the homepage.",
-      "ruleId": "schema/no-organization"
     },
     {
       "severity": "info",
@@ -106,7 +92,7 @@
       "ruleId": "content/answer-first"
     }
   ],
-  "score": 93,
+  "score": 95,
   "grade": "A",
   "categories": {
     "ai-crawler": {
@@ -171,10 +157,10 @@
       ]
     },
     "schema": {
-      "score": 90,
+      "score": 98,
       "errors": 0,
-      "warnings": 1,
-      "infos": 2,
+      "warnings": 0,
+      "infos": 1,
       "rulesRun": [
         "schema/no-jsonld",
         "schema/invalid-jsonld",
@@ -185,9 +171,11 @@
         "schema/required-fields"
       ],
       "passed": [
+        "schema/no-jsonld",
         "schema/invalid-jsonld",
         "schema/missing-article-fields",
         "schema/no-faq-schema",
+        "schema/no-organization",
         "schema/required-fields"
       ]
     },
