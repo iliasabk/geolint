@@ -5,12 +5,12 @@
   },
   "url": "https://stripe.com/",
   "finalUrl": "https://stripe.com/",
-  "scannedAt": "2026-12-07T16:57:41.447Z",
-  "durationMs": 1050,
+  "scannedAt": "2026-12-08T16:41:23.948Z",
+  "durationMs": 1007,
   "page": {
     "status": 200,
     "contentType": "text/html; charset=utf-8",
-    "timingMs": 113,
+    "timingMs": 73,
     "redirected": false
   },
   "robots": {
@@ -71,7 +71,7 @@
     },
     {
       "severity": "info",
-      "message": "31 of 35 images have no alt text",
+      "message": "30 of 34 images have no alt text",
       "detail": "Alt text is the primary way AI systems understand what an image shows; missing alt makes visual content uncitable.",
       "fix": "Write descriptive alt text for meaningful images (purely decorative ones can keep alt=\"\").",
       "ruleId": "content/images-no-alt"
