@@ -5,12 +5,12 @@
   },
   "url": "https://github.com/",
   "finalUrl": "https://github.com/",
-  "scannedAt": "2026-12-09T18:56:09.201Z",
-  "durationMs": 615,
+  "scannedAt": "2026-12-10T20:51:12.126Z",
+  "durationMs": 1013,
   "page": {
     "status": 200,
     "contentType": "text/html; charset=utf-8",
-    "timingMs": 55,
+    "timingMs": 135,
     "redirected": false
   },
   "robots": {
@@ -116,10 +116,10 @@
     },
     {
       "severity": "warn",
-      "message": "377 of 377 sitemap URLs lack a <lastmod>",
+      "message": "376 of 376 sitemap URLs lack a <lastmod>",
       "detail": "Without lastmod, crawlers cannot tell which pages changed — they either re-fetch everything or trust nothing.",
       "fix": "Emit an accurate <lastmod> for every <url> in the sitemap.",
-      "evidence": "0/377 URLs carry <lastmod>",
+      "evidence": "0/376 URLs carry <lastmod>",
       "ruleId": "technical/sitemap-quality"
     }
   ],
