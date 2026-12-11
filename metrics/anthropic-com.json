@@ -5,12 +5,12 @@
   },
   "url": "https://www.anthropic.com/",
   "finalUrl": "https://www.anthropic.com/",
-  "scannedAt": "2026-12-10T20:51:13.343Z",
-  "durationMs": 1886,
+  "scannedAt": "2026-12-11T21:56:24.589Z",
+  "durationMs": 1253,
   "page": {
     "status": 200,
     "contentType": "text/html; charset=utf-8",
-    "timingMs": 193,
+    "timingMs": 84,
     "redirected": false
   },
   "robots": {
@@ -57,6 +57,14 @@
       "ruleId": "schema/no-breadcrumb"
     },
     {
+      "severity": "warn",
+      "message": "Thin content — only ~198 words of visible text",
+      "detail": "Pages with very little extractable text give AI engines nothing to quote; they also correlate with client-rendered shells.",
+      "fix": "Expand the page with substantive, answerable content — explanations, specifics, Q&A.",
+      "evidence": "198 words",
+      "ruleId": "content/thin-content"
+    },
+    {
       "severity": "info",
       "message": "No question-shaped headings (h2/h3 ending in \"?\")",
       "detail": "Question headings map directly onto user prompts and make sections self-contained citable answers.",
@@ -79,7 +87,7 @@
     },
     {
       "severity": "info",
-      "message": "5 of 5 images have no alt text",
+      "message": "4 of 4 images have no alt text",
       "detail": "Alt text is the primary way AI systems understand what an image shows; missing alt makes visual content uncitable.",
       "fix": "Write descriptive alt text for meaningful images (purely decorative ones can keep alt=\"\").",
       "ruleId": "content/images-no-alt"
@@ -92,7 +100,7 @@
       "ruleId": "content/answer-first"
     }
   ],
-  "score": 95,
+  "score": 94,
   "grade": "A",
   "categories": {
     "ai-crawler": {
@@ -180,9 +188,9 @@
       ]
     },
     "content": {
-      "score": 86,
+      "score": 80,
       "errors": 0,
-      "warnings": 1,
+      "warnings": 2,
       "infos": 4,
       "rulesRun": [
         "content/thin-content",
@@ -199,7 +207,6 @@
         "content/stale-dates"
       ],
       "passed": [
-        "content/thin-content",
         "content/no-h1",
         "content/no-data-points",
         "content/no-structure",
