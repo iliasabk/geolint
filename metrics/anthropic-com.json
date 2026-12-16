@@ -5,12 +5,12 @@
   },
   "url": "https://www.anthropic.com/",
   "finalUrl": "https://www.anthropic.com/",
-  "scannedAt": "2026-12-16T01:08:08.753Z",
-  "durationMs": 1370,
+  "scannedAt": "2026-12-16T15:57:20.601Z",
+  "durationMs": 1613,
   "page": {
     "status": 200,
     "contentType": "text/html; charset=utf-8",
-    "timingMs": 83,
+    "timingMs": 81,
     "redirected": false
   },
   "robots": {

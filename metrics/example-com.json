@@ -5,12 +5,12 @@
   },
   "url": "https://example.com/",
   "finalUrl": "https://example.com/",
-  "scannedAt": "2026-12-16T01:08:17.471Z",
-  "durationMs": 140,
+  "scannedAt": "2026-12-16T15:57:29.640Z",
+  "durationMs": 432,
   "page": {
     "status": 200,
     "contentType": "text/html; charset=utf-8",
-    "timingMs": 49,
+    "timingMs": 138,
     "redirected": false
   },
   "robots": {
