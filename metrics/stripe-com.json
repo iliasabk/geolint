@@ -5,12 +5,12 @@
   },
   "url": "https://stripe.com/",
   "finalUrl": "https://stripe.com/",
-  "scannedAt": "2026-12-16T15:57:24.877Z",
-  "durationMs": 1222,
+  "scannedAt": "2026-12-17T11:39:28.550Z",
+  "durationMs": 1048,
   "page": {
     "status": 200,
     "contentType": "text/html; charset=utf-8",
-    "timingMs": 203,
+    "timingMs": 124,
     "redirected": false
   },
   "robots": {

@@ -5,12 +5,12 @@
   },
   "url": "https://github.com/",
   "finalUrl": "https://github.com/",
-  "scannedAt": "2026-12-16T15:57:13.135Z",
-  "durationMs": 7345,
+  "scannedAt": "2026-12-17T11:39:23.077Z",
+  "durationMs": 1219,
   "page": {
     "status": 200,
     "contentType": "text/html; charset=utf-8",
-    "timingMs": 150,
+    "timingMs": 51,
     "redirected": false
   },
   "robots": {
@@ -102,7 +102,7 @@
     },
     {
       "severity": "info",
-      "message": "15 of 22 images have no alt text",
+      "message": "14 of 21 images have no alt text",
       "detail": "Alt text is the primary way AI systems understand what an image shows; missing alt makes visual content uncitable.",
       "fix": "Write descriptive alt text for meaningful images (purely decorative ones can keep alt=\"\").",
       "ruleId": "content/images-no-alt"
