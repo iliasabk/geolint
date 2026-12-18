@@ -5,12 +5,12 @@
   },
   "url": "https://www.anthropic.com/",
   "finalUrl": "https://www.anthropic.com/",
-  "scannedAt": "2026-12-17T11:39:24.490Z",
-  "durationMs": 1641,
+  "scannedAt": "2026-12-18T11:16:27.480Z",
+  "durationMs": 1293,
   "page": {
     "status": 200,
     "contentType": "text/html; charset=utf-8",
-    "timingMs": 78,
+    "timingMs": 70,
     "redirected": false
   },
   "robots": {
@@ -58,10 +58,10 @@
     },
     {
       "severity": "warn",
-      "message": "Thin content — only ~198 words of visible text",
+      "message": "Thin content — only ~189 words of visible text",
       "detail": "Pages with very little extractable text give AI engines nothing to quote; they also correlate with client-rendered shells.",
       "fix": "Expand the page with substantive, answerable content — explanations, specifics, Q&A.",
-      "evidence": "198 words",
+      "evidence": "189 words",
       "ruleId": "content/thin-content"
     },
     {
