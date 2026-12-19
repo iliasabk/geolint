@@ -5,12 +5,12 @@
   },
   "url": "https://vercel.com/",
   "finalUrl": "https://vercel.com/",
-  "scannedAt": "2026-12-18T11:16:32.825Z",
-  "durationMs": 2825,
+  "scannedAt": "2026-12-19T10:45:04.329Z",
+  "durationMs": 3879,
   "page": {
     "status": 200,
     "contentType": "text/html; charset=utf-8",
-    "timingMs": 98,
+    "timingMs": 137,
     "redirected": false
   },
   "robots": {
@@ -23,7 +23,7 @@
     "url": "https://vercel.com/llms.txt",
     "status": 200,
     "title": "Vercel",
-    "linkCount": 113
+    "linkCount": 115
   },
   "findings": [
     {
