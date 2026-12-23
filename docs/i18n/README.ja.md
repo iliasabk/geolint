@@ -6,6 +6,8 @@
 
 <h1 align="center">geolint</h1>
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-iliasabk-geolint-942ca4c5/badge.svg)](https://www.tensorblock.co/mcp/servers/github-iliasabk-geolint-942ca4c5)
+
 <p align="center">
   <strong>AI検索のためのESLint。</strong> あなたのWebサイトがAI検索に対応しているかを監査します —
   AIクローラーのアクセス可否、llms.txt、構造化データ、引用されやすさをチェック。
