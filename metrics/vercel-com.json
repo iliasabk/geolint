@@ -5,12 +5,12 @@
   },
   "url": "https://vercel.com/",
   "finalUrl": "https://vercel.com/",
-  "scannedAt": "2026-12-23T12:17:15.040Z",
-  "durationMs": 2001,
+  "scannedAt": "2026-12-24T12:25:12.777Z",
+  "durationMs": 1714,
   "page": {
     "status": 200,
     "contentType": "text/html; charset=utf-8",
-    "timingMs": 347,
+    "timingMs": 131,
     "redirected": false
   },
   "robots": {
@@ -91,17 +91,9 @@
       "detail": "A 1–2 sentence description gives answer engines a clean, pre-written summary of the page.",
       "fix": "Write a meta[name=description] of ~50–160 characters summarizing the page.",
       "ruleId": "technical/meta-description"
-    },
-    {
-      "severity": "warn",
-      "message": "robots.txt declares a sitemap that does not resolve",
-      "detail": "GET https://vercel.com/crawled-sitemap.xml returned HTTP 500.",
-      "fix": "Fix the Sitemap URL in robots.txt or publish the file at the declared location.",
-      "evidence": "https://vercel.com/crawled-sitemap.xml → HTTP 500",
-      "ruleId": "technical/sitemap-quality"
     }
   ],
-  "score": 94,
+  "score": 95,
   "grade": "A",
   "categories": {
     "ai-crawler": {
@@ -219,9 +211,9 @@
       ]
     },
     "technical": {
-      "score": 92,
+      "score": 98,
       "errors": 0,
-      "warnings": 1,
+      "warnings": 0,
       "infos": 1,
       "rulesRun": [
         "technical/page-unreachable",
@@ -245,7 +237,8 @@
         "technical/title-missing",
         "technical/slow-response",
         "technical/redirect",
-        "technical/https"
+        "technical/https",
+        "technical/sitemap-quality"
       ]
     }
   },
