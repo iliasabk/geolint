@@ -6,6 +6,8 @@
 
 <h1 align="center">geolint</h1>
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-iliasabk-geolint-942ca4c5/badge.svg)](https://www.tensorblock.co/mcp/servers/github-iliasabk-geolint-942ca4c5)
+
 <p align="center">
   <strong>ESLint für KI-Suche.</strong> Prüfe deine Website auf KI-Suchbereitschaft —
   KI-Crawler-Zugriff, llms.txt, strukturierte Daten und Zitierfähigkeit.
