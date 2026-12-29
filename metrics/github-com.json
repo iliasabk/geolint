@@ -5,12 +5,12 @@
   },
   "url": "https://github.com/",
   "finalUrl": "https://github.com/",
-  "scannedAt": "2026-12-28T14:13:37.017Z",
-  "durationMs": 604,
+  "scannedAt": "2026-12-29T13:29:39.095Z",
+  "durationMs": 1146,
   "page": {
     "status": 200,
     "contentType": "text/html; charset=utf-8",
-    "timingMs": 64,
+    "timingMs": 121,
     "redirected": false
   },
   "robots": {
