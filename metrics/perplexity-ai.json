@@ -5,9 +5,14 @@
   },
   "url": "https://www.perplexity.ai/",
   "finalUrl": "https://www.perplexity.ai/",
-  "scannedAt": "2026-12-31T13:04:10.051Z",
-  "durationMs": 5654,
-  "page": null,
+  "scannedAt": "2027-01-01T13:38:10.070Z",
+  "durationMs": 484,
+  "page": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "timingMs": 174,
+    "redirected": false
+  },
   "robots": {
     "url": "https://www.perplexity.ai/robots.txt",
     "status": 200,
@@ -48,16 +53,80 @@
       "ruleId": "llms-txt/ai-manifest"
     },
     {
+      "severity": "warn",
+      "message": "No JSON-LD structured data on the page",
+      "detail": "AI engines use schema.org markup to identify entities, dates, authors and page types. Without it they fall back to unreliable inference.",
+      "fix": "Add JSON-LD blocks describing the page (Article, Organization, BreadcrumbList, FAQPage as appropriate).",
+      "ruleId": "schema/no-jsonld"
+    },
+    {
+      "severity": "info",
+      "message": "No Organization schema found",
+      "detail": "Without entity grounding, engines cannot connect this site to a known organization — weaker trust signals for citation.",
+      "fix": "Add an Organization JSON-LD block (name, url, logo, sameAs links) at least on the homepage.",
+      "ruleId": "schema/no-organization"
+    },
+    {
+      "severity": "info",
+      "message": "No BreadcrumbList schema found",
+      "detail": "Breadcrumbs expose site structure to machines; without them a page floats without context.",
+      "fix": "Add BreadcrumbList JSON-LD matching the visible breadcrumb trail.",
+      "ruleId": "schema/no-breadcrumb"
+    },
+    {
+      "severity": "warn",
+      "message": "Thin content — only ~0 words of visible text",
+      "detail": "Pages with very little extractable text give AI engines nothing to quote; they also correlate with client-rendered shells.",
+      "fix": "Expand the page with substantive, answerable content — explanations, specifics, Q&A.",
+      "evidence": "0 words",
+      "ruleId": "content/thin-content"
+    },
+    {
+      "severity": "warn",
+      "message": "No <h1> on the page",
+      "detail": "The H1 anchors how machines understand and index the page topic.",
+      "fix": "Add one descriptive <h1> that states what the page is about.",
+      "ruleId": "content/no-h1"
+    },
+    {
+      "severity": "info",
+      "message": "No question-shaped headings (h2/h3 ending in \"?\")",
+      "detail": "Question headings map directly onto user prompts and make sections self-contained citable answers.",
+      "fix": "Rewrite a few section headings as the actual questions your audience asks.",
+      "ruleId": "content/no-question-headings"
+    },
+    {
+      "severity": "warn",
+      "message": "No machine-readable publication or modified date found",
+      "detail": "Checked <time datetime>, article:* meta tags and JSON-LD datePublished/dateModified — none present.",
+      "fix": "Expose a date via <time datetime=\"…\">, article:published_time meta or JSON-LD datePublished/dateModified.",
+      "ruleId": "content/missing-dates"
+    },
+    {
+      "severity": "info",
+      "message": "No author attribution found",
+      "detail": "No meta[name=author], rel=author, JSON-LD author or author/byline markup — the content looks anonymous.",
+      "fix": "Attribute the content: an author byline, meta[name=author] or a Person in JSON-LD author.",
+      "ruleId": "content/no-author"
+    },
+    {
+      "severity": "info",
+      "message": "Few concrete data points found (0 numeric stats)",
+      "detail": "Percentages, growth figures and quantities give AI engines precise, attributable claims to quote.",
+      "fix": "Add verifiable numbers — percentages, counts, benchmarks — near the claims they support.",
+      "ruleId": "content/no-data-points"
+    },
+    {
       "severity": "error",
-      "message": "Page could not be fetched",
-      "detail": "The request failed at the network level (DNS, connection, TLS or timeout). AI crawlers hitting the same wall see nothing.",
-      "fix": "Check the URL, DNS, TLS certificate and that the server responds to plain GET requests without requiring JS or auth.",
-      "evidence": "https://www.perplexity.ai/",
-      "ruleId": "technical/page-unreachable"
+      "message": "Page appears client-rendered — AI crawlers see an empty shell",
+      "detail": "A JS mount point (id=\"root\"/\"app\"/\"__next\"…) is present but only ~0 words of text shipped in the HTML. Crawlers without a JS engine get almost nothing.",
+      "fix": "Use server-side rendering, static generation or prerendering so the real content is in the first HTML response.",
+      "evidence": "0 words of visible text",
+      "ruleId": "technical/client-rendered"
     }
   ],
-  "score": 95,
-  "grade": "A",
+  "score": 88,
+  "grade": "B",
   "categories": {
     "ai-crawler": {
       "score": 100,
@@ -121,10 +190,10 @@
       ]
     },
     "schema": {
-      "score": 100,
+      "score": 90,
       "errors": 0,
-      "warnings": 0,
-      "infos": 0,
+      "warnings": 1,
+      "infos": 2,
       "rulesRun": [
         "schema/no-jsonld",
         "schema/invalid-jsonld",
@@ -135,20 +204,17 @@
         "schema/required-fields"
       ],
       "passed": [
-        "schema/no-jsonld",
         "schema/invalid-jsonld",
         "schema/missing-article-fields",
         "schema/no-faq-schema",
-        "schema/no-organization",
-        "schema/no-breadcrumb",
         "schema/required-fields"
       ]
     },
     "content": {
-      "score": 100,
+      "score": 76,
       "errors": 0,
-      "warnings": 0,
-      "infos": 0,
+      "warnings": 3,
+      "infos": 3,
       "rulesRun": [
         "content/thin-content",
         "content/no-h1",
@@ -164,12 +230,6 @@
         "content/stale-dates"
       ],
       "passed": [
-        "content/thin-content",
-        "content/no-h1",
-        "content/no-question-headings",
-        "content/missing-dates",
-        "content/no-author",
-        "content/no-data-points",
         "content/images-no-alt",
         "content/no-structure",
         "content/lang-missing",
@@ -197,8 +257,8 @@
         "technical/sitemap-quality"
       ],
       "passed": [
+        "technical/page-unreachable",
         "technical/http-error",
-        "technical/client-rendered",
         "technical/sitemap-missing",
         "technical/canonical",
         "technical/title-missing",
